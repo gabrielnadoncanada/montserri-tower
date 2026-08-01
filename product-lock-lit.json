@@ -1,0 +1,46 @@
+{
+  "product_name": "Petit Eveil convertible crib V0.4 — 3 mattress heights, converts to a toddler bed",
+  "product_id": "lit-enfant-barreaux-v0-4",
+  "variant": "natural-matte birch plywood, slatted panels",
+  "fingerprint": "V0-4-2026-07-29-position-basse",
+  "description": "A slatted crib made entirely of flat 18 mm birch plywood panels. There are no turned spindles and no round bars anywhere: every 'bar' is a narrow vertical SLOT machined through a solid flat panel, with rounded ends. Two end panels (head and foot) and two long sides. Each long side is made of TWO separate stacked panels — a lower barrier panel and an upper panel — meeting at a solid horizontal belt about mid-height. The same solid belt runs across the end panels, so a continuous horizontal band circles the whole crib. The feet are cut out of the end panels themselves as a shallow arch, not added as separate legs.",
+  "overall_mm": { "length": 1382, "width": 772, "height": 880 },
+  "part_count": 20,
+  "visible_parts": [
+    "P01/P02 — head and foot panels, each one solid piece of 18 mm plywood, 772 mm wide and 880 mm tall, with 8 vertical rounded-end slots in two rows, a solid horizontal belt between the rows, softly rounded top corners, and a shallow arch cut at the bottom leaving a short foot at each side",
+    "P03/P04 — lower barrier panels of the long sides, 1346 mm long and 408 mm tall, with one row of vertical rounded-end slots",
+    "P07/P08 — upper panels of the long sides, 1346 mm long and 360 mm tall, with one row of vertical rounded-end slots, sitting directly on top of the barrier panels",
+    "P06 — 12 flat slats forming the mattress base, visible only from above when no mattress is fitted",
+    "the horizontal belt where the two side panels meet is a plain solid band of plywood, roughly 60 mm tall, with no slot crossing it"
+  ],
+  "materials": [
+    "18 mm birch plywood throughout, every single part. Warm natural birch tone, honey-cream, NOT white, NOT painted, NOT bleached, NOT grey.",
+    "Fine natural grain clearly visible on every face, with the subtle figure of real birch veneer.",
+    "Every exposed edge, including the inside of every slot, shows the stacked laminations as thin alternating light and darker lines — this layered edge is a signature detail and must read clearly.",
+    "clear water-based matte sealer, 5 to 15 gloss units, wood grain fully visible"
+  ],
+  "hardware": [
+    "black hex socket button-head M6 bolts on the outer face of each end panel, heads recessed in shallow counterbores",
+    "on each end panel, a vertical column of small recessed holes near each outer edge — these are the three mattress-height positions; they are small and discreet and must never be enlarged or turned into decoration",
+    "no visible fastener anywhere on the inner faces the child can touch"
+  ],
+  "prohibited_changes": [
+    "the bars are SLOTS cut through flat panels — never render them as round turned spindles, dowels, tubes or a traditional stick-built crib",
+    "each long side is TWO stacked panels with a visible horizontal joint at the belt — never render it as one single tall panel",
+    "the solid horizontal belt must stay unbroken — never let a slot cross it",
+    "the feet are an arch cut out of the end panels — never add separate legs, posts, corner posts, finials or castors",
+    "never add a drop-side, a hinged gate, a sliding rail or any moving side",
+    "never add a canopy, a drawer, a changing table, a shelf, a mobile or bedding beyond a plain mattress",
+    "never add decorative cut-outs: no hearts, stars, clouds, animals or arches other than the foot arch",
+    "the crib is rectangular in plan — never make it oval, round or curved"
+  ],
+  "openings": [
+    "the top of the crib is fully open",
+    "the vertical slots run through the panels, so the room is visible through them",
+    "the underside of the crib is open between the two end feet"
+  ],
+  "mechanisms": [
+    "the mattress base is a separate frame bolted to the inner face of the end panels at three heights — 550 mm for a newborn, 375 mm, and 200 mm once the child stands",
+    "to convert to a toddler bed, the upper panel of one long side is unbolted and bolted flat against the outside of the barrier panel below it, where it stays for good — it is never stored away"
+  ]
+}

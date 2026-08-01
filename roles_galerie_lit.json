@@ -1,0 +1,11 @@
+[
+  ["master", ["produit_master"]],
+  ["config-haute", ["config_haute"]],
+  ["config-moyenne", ["config_moyenne"]],
+  ["config-basse", ["config_basse"]],
+  ["lit-bambin", ["mode_bambin"]],
+  ["arriere", ["produit_trois-quarts-arriere"]],
+  ["detail-ceinture", ["macro_ceinture"]],
+  ["detail-reglage", ["macro_percages_reglage"]],
+  ["detail-sommier", ["macro_cadre_sommier"]]
+]

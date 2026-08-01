@@ -1,0 +1,39 @@
+{
+  "shot_id": "material-pass",
+  "product_name": "Petit Eveil learning tower V0.3 — adjustable platform and step, 3 height configurations",
+  "product_fingerprint": "design-gele-2026-07-28-config-A",
+  "variant": "natural-matte birch plywood with solid beech dowels",
+  "mode": "edit",
+  "base_image": null,
+  "mask_image": null,
+  "model": "gpt-image-2",
+  "size": "1024x1024",
+  "quality": "high",
+  "background": "auto",
+  "input_fidelity": null,
+  "reference_images": [
+    {
+      "path": "refs_mat/config_C/config_C.png",
+      "sha256": "f90b1b178868ac02df32e9738efe420e53f8385a404593d75c48f274fd748e85"
+    }
+  ],
+  "prompt_path": "marketing_ai_mat/config_C/material-pass/prompt.md",
+  "requested_at": "2026-07-29T04:43:13.290Z",
+  "status": "generated",
+  "output_path": "marketing_ai_mat/config_C/material-pass/material-pass.png",
+  "openai_created": 1785300318,
+  "usage": {
+    "input_tokens": 3449,
+    "input_tokens_details": {
+      "image_tokens": 1521,
+      "text_tokens": 1928
+    },
+    "output_tokens": 7024,
+    "output_tokens_details": {
+      "image_tokens": 7024,
+      "text_tokens": 0
+    },
+    "total_tokens": 10473
+  },
+  "generated_at": "2026-07-29T04:45:18.826Z"
+}

@@ -1,0 +1,10 @@
+[
+  ["master", ["produit_master"]],
+  ["trois-quarts", ["produit_trois-quarts-avant"]],
+  ["face", ["produit_face"]],
+  ["reglage-bas", ["config_c_basse"]],
+  ["arriere", ["produit_trois-quarts-arriere"]],
+  ["poignee", ["macro_poignee_ronde"]],
+  ["rainure", ["macro_rainure_plateau"]],
+  ["lest", ["macro_lest_sous_marche"]]
+]

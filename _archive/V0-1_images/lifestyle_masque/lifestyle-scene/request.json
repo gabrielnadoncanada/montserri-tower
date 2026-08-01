@@ -1,0 +1,17 @@
+{
+  "shot_id": "lifestyle-scene",
+  "product_name": "Petit Eveil learning tower — 3 platforms, 2 adjustable steps",
+  "product_fingerprint": "plan-V0.1-config-A",
+  "variant": "natural-matte birch plywood",
+  "mode": "inpaint",
+  "base_image": "lifestyle\\base_opaque.png",
+  "mask_image": "lifestyle\\canevas.png",
+  "model": "gpt-image-2",
+  "size": "1024x1024",
+  "quality": "high",
+  "background": "auto",
+  "input_fidelity": "high",
+  "reference_images": [],
+  "prompt_path": "lifestyle_masque/lifestyle-scene/prompt.md",
+  "requested_at": "2026-07-26T23:34:15.561Z"
+}

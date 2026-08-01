@@ -1,0 +1,11 @@
+{
+  "_source": "rendu_photo_tour.py — studio et materiaux communs",
+  "_statut": "Le produit ne definit que les reglages photographiques.",
+  "samples": 600,
+  "resolution": 1024,
+  "champ": 1200.0,
+  "lens": 85.0,
+  "view_x": -1.4,
+  "view_y": -2.0,
+  "view_z": 0.75
+}

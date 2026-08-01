@@ -1,0 +1,9 @@
+{
+  "status": 400,
+  "error": {
+    "message": "The model 'gpt-image-2' does not support the 'input_fidelity' parameter.",
+    "type": "image_generation_user_error",
+    "param": "input_fidelity",
+    "code": "invalid_input_fidelity_model"
+  }
+}

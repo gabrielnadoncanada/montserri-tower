@@ -1,0 +1,7 @@
+[
+  ["master",     ["produit_master"]],
+  ["lit-bambin", ["mode_bambin"]],
+  ["trois-quarts", ["vue_trois-quarts"]],
+  ["arriere",    ["produit_trois-quarts-arriere"]],
+  ["cote",       ["vue_cote"]]
+]

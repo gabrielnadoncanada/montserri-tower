@@ -1,0 +1,50 @@
+{
+  "shot_id": "master-product",
+  "product_name": "Petit Eveil convertible crib V0.4 — 3 mattress heights, converts to a toddler bed",
+  "product_fingerprint": "V0-4-2026-07-29-position-basse",
+  "variant": "natural-matte birch plywood, slatted panels",
+  "mode": "edit",
+  "base_image": null,
+  "mask_image": null,
+  "model": "gpt-image-1",
+  "size": "1024x1024",
+  "quality": "high",
+  "background": "auto",
+  "input_fidelity": "high",
+  "reference_images": [
+    {
+      "path": "references_3d_lit/master-product.png",
+      "sha256": "073de68684810b820381a88698b922ea902e55d977a483747b859f93c5cf07c2"
+    },
+    {
+      "path": "references_3d_lit/front-three-quarter.png",
+      "sha256": "6ac07eb12b1eebd611931aa5a66bb14672ec05af7213ee1cb8642ba2f1d7dda1"
+    },
+    {
+      "path": "references_3d_lit/front-view.png",
+      "sha256": "210f17f8f64508c671b318445c54a2374bb6a881bba0b4c989ccc1ccdc486efe"
+    },
+    {
+      "path": "references_3d_lit/left-view.png",
+      "sha256": "942a9b8ef59a3f987e189e8bc8f0387068666591edb3de5459a8d7387af541db"
+    },
+    {
+      "path": "references_3d_lit/rear-three-quarter.png",
+      "sha256": "a1d8e12e315013158dfe09b593b8997c3ac053262423731798e1f704313ed30f"
+    },
+    {
+      "path": "references_3d_lit/rear-view.png",
+      "sha256": "ee4208cecd65786fb26df9be069245f8523bfc7a7c219e6b8ba3a4290cab9ad1"
+    },
+    {
+      "path": "references_3d_lit/right-view.png",
+      "sha256": "38dacd4064d79bff5b54d5c0a33fde9f05f89603802e9cf3926895da0970afa9"
+    },
+    {
+      "path": "references_3d_lit/top-view.png",
+      "sha256": "192fbeaa7fba902a59992e875261fca84836d1101884ac78b0b9d0dad858d656"
+    }
+  ],
+  "prompt_path": "visuals_lit/master-product/prompt.md",
+  "requested_at": "2026-07-30T01:46:47.770Z"
+}

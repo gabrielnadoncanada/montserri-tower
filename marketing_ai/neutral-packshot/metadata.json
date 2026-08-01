@@ -1,0 +1,67 @@
+{
+  "shot_id": "neutral-packshot",
+  "product_name": "Petit Eveil learning tower V0.3 — adjustable platform and step, 3 height configurations",
+  "product_fingerprint": "design-gele-2026-07-28-config-A",
+  "variant": "natural-matte birch plywood with solid beech dowels",
+  "mode": "edit",
+  "base_image": null,
+  "mask_image": null,
+  "model": "gpt-image-2",
+  "size": "1024x1024",
+  "quality": "high",
+  "background": "auto",
+  "input_fidelity": null,
+  "reference_images": [
+    {
+      "path": "references_3d_v03/master-product.png",
+      "sha256": "72c8852bd08b470088631df07dc7a9d574fe3a5ca68c44d1a573a52f4a7dd6ec"
+    },
+    {
+      "path": "references_3d_v03/front-three-quarter.png",
+      "sha256": "ef69ff69d7737da3aa5e2e0d60217f11fd69f949e7cc590d74533a65ad1cf416"
+    },
+    {
+      "path": "references_3d_v03/front-view.png",
+      "sha256": "3da68d1165dd31dfdda18f5d67557b0d5ca0c7fabc9af3c6c3910ffdd233db23"
+    },
+    {
+      "path": "references_3d_v03/left-view.png",
+      "sha256": "665284075e4bea40773bd9d47c7fc3a8d2de661caf8bc1a4c79896d12d046494"
+    },
+    {
+      "path": "references_3d_v03/rear-three-quarter.png",
+      "sha256": "33bcfeb0f2da937033feb2be0a020473efc98d80be1899f58614ebb9e30e50aa"
+    },
+    {
+      "path": "references_3d_v03/rear-view.png",
+      "sha256": "75ec88f11fce00f1b5d59d84d80b05dc3fba93e5f78cf459019a3874dffe8ce6"
+    },
+    {
+      "path": "references_3d_v03/right-view.png",
+      "sha256": "8b2d9742e361bbf63896651669b1ceb9089815c987f3cd525257f1cb8f291b47"
+    },
+    {
+      "path": "references_3d_v03/top-view.png",
+      "sha256": "138d0b9327f81aa9f444976e365ef247a9dde6f10e0ac268c704b95597f426df"
+    }
+  ],
+  "prompt_path": "marketing_ai/neutral-packshot/prompt.md",
+  "requested_at": "2026-07-29T04:20:46.883Z",
+  "status": "generated",
+  "output_path": "marketing_ai/neutral-packshot/neutral-packshot.png",
+  "openai_created": 1785298984,
+  "usage": {
+    "input_tokens": 8,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 8
+    },
+    "output_tokens": 7024,
+    "output_tokens_details": {
+      "image_tokens": 7024,
+      "text_tokens": 0
+    },
+    "total_tokens": 7032
+  },
+  "generated_at": "2026-07-29T04:23:04.863Z"
+}

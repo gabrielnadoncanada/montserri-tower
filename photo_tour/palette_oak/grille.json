@@ -1,0 +1,248 @@
+{
+ "places": [
+  {
+   "index": 0,
+   "nom": "White Oak Wood Veneer",
+   "col": 0,
+   "lig": 0
+  },
+  {
+   "index": 1,
+   "nom": "White Oak",
+   "col": 1,
+   "lig": 0
+  },
+  {
+   "index": 2,
+   "nom": "Oak White",
+   "col": 2,
+   "lig": 0
+  },
+  {
+   "index": 3,
+   "nom": "Hunton White oak",
+   "col": 3,
+   "lig": 0
+  },
+  {
+   "index": 4,
+   "nom": "Wood Smooth White Oak",
+   "col": 4,
+   "lig": 0
+  },
+  {
+   "index": 5,
+   "nom": "Wood Streaked White Oak",
+   "col": 5,
+   "lig": 0
+  },
+  {
+   "index": 6,
+   "nom": "White Oak. Quercus alba",
+   "col": 6,
+   "lig": 0
+  },
+  {
+   "index": 7,
+   "nom": "White Oak Laminated Particle board",
+   "col": 7,
+   "lig": 0
+  },
+  {
+   "index": 8,
+   "nom": "Wood Floor White Oak",
+   "col": 0,
+   "lig": 1
+  },
+  {
+   "index": 9,
+   "nom": "Wood Floor Old White Oak",
+   "col": 1,
+   "lig": 1
+  },
+  {
+   "index": 10,
+   "nom": "Oak Veneer 01",
+   "col": 2,
+   "lig": 1
+  },
+  {
+   "index": 11,
+   "nom": "Oak Wood Veneer",
+   "col": 3,
+   "lig": 1
+  },
+  {
+   "index": 12,
+   "nom": "Light Oak Veneer",
+   "col": 4,
+   "lig": 1
+  },
+  {
+   "index": 13,
+   "nom": "Dry Oak Wood Veneer",
+   "col": 5,
+   "lig": 1
+  },
+  {
+   "index": 14,
+   "nom": "Fine Oak Wood Veneer",
+   "col": 6,
+   "lig": 1
+  },
+  {
+   "index": 15,
+   "nom": "Brown Oak Wood Veneer",
+   "col": 7,
+   "lig": 1
+  },
+  {
+   "index": 16,
+   "nom": "Royal Oak Wood Veneer",
+   "col": 0,
+   "lig": 2
+  },
+  {
+   "index": 17,
+   "nom": "Rough Oak Wood Veneer",
+   "col": 1,
+   "lig": 2
+  },
+  {
+   "index": 18,
+   "nom": "Light Oak Wood Veneer",
+   "col": 2,
+   "lig": 2
+  },
+  {
+   "index": 19,
+   "nom": "Natur Oak Wood Veneer",
+   "col": 3,
+   "lig": 2
+  },
+  {
+   "index": 20,
+   "nom": "Cognac Oak Wood Veneer",
+   "col": 4,
+   "lig": 2
+  },
+  {
+   "index": 21,
+   "nom": "Kendal Oak Wood Veneer",
+   "col": 5,
+   "lig": 2
+  },
+  {
+   "index": 22,
+   "nom": "Natural Oak Wood Veneer",
+   "col": 6,
+   "lig": 2
+  },
+  {
+   "index": 23,
+   "nom": "Sherman Oak Wood Veneer",
+   "col": 7,
+   "lig": 2
+  },
+  {
+   "index": 24,
+   "nom": "Halifax Oak Wood Veneer",
+   "col": 0,
+   "lig": 3
+  },
+  {
+   "index": 25,
+   "nom": "Bleached Oak Wood Veneer",
+   "col": 1,
+   "lig": 3
+  },
+  {
+   "index": 26,
+   "nom": "Vichenza Oak Wood Veneer",
+   "col": 2,
+   "lig": 3
+  },
+  {
+   "index": 27,
+   "nom": "Corbridge Oak Wood Veneer",
+   "col": 3,
+   "lig": 3
+  },
+  {
+   "index": 28,
+   "nom": "Composite Oak Wood Veneer",
+   "col": 4,
+   "lig": 3
+  },
+  {
+   "index": 29,
+   "nom": "Variegated Oak Wood Veneer",
+   "col": 5,
+   "lig": 3
+  },
+  {
+   "index": 30,
+   "nom": "Oak",
+   "col": 6,
+   "lig": 3
+  },
+  {
+   "index": 31,
+   "nom": "Oak Wood",
+   "col": 7,
+   "lig": 3
+  },
+  {
+   "index": 32,
+   "nom": "Oak wood",
+   "col": 0,
+   "lig": 4
+  },
+  {
+   "index": 33,
+   "nom": "Light Oak",
+   "col": 1,
+   "lig": 4
+  },
+  {
+   "index": 34,
+   "nom": "Natural Oak",
+   "col": 2,
+   "lig": 4
+  },
+  {
+   "index": 35,
+   "nom": "Oak Natural",
+   "col": 3,
+   "lig": 4
+  },
+  {
+   "index": 36,
+   "nom": "European Oak",
+   "col": 4,
+   "lig": 4
+  },
+  {
+   "index": 37,
+   "nom": "Warm Oak Wood",
+   "col": 5,
+   "lig": 4
+  },
+  {
+   "index": 38,
+   "nom": "Raw Oak Grain",
+   "col": 6,
+   "lig": 4
+  },
+  {
+   "index": 39,
+   "nom": "Light Oak Wood",
+   "col": 7,
+   "lig": 4
+  }
+ ],
+ "cols": 8,
+ "lignes": 5,
+ "res_x": 2600,
+ "res_y": 1998
+}

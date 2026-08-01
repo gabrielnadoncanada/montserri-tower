@@ -1,0 +1,9 @@
+[
+  ["master", ["produit_master"]],
+  ["trois-quarts", ["produit_trois-quarts-avant"]],
+  ["face", ["produit_face"]],
+  ["profil", ["produit_profil"]],
+  ["arriere", ["produit_trois-quarts-arriere"]],
+  ["marches", ["macro_marches"]],
+  ["poignee", ["macro_poignee"]]
+]

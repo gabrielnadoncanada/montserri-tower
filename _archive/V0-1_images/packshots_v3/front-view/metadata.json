@@ -1,0 +1,67 @@
+{
+  "shot_id": "front-view",
+  "product_name": "Petit Eveil learning tower — 3 platforms, 2 adjustable steps",
+  "product_fingerprint": "plan-V0.1-config-A",
+  "variant": "natural-matte birch plywood",
+  "mode": "edit",
+  "base_image": null,
+  "mask_image": null,
+  "model": "gpt-image-2",
+  "size": "1024x1024",
+  "quality": "high",
+  "background": "auto",
+  "input_fidelity": null,
+  "reference_images": [
+    {
+      "path": "refs_packshot/front-view.png",
+      "sha256": "378d41831c2ca7ef66dce38b95d7284633939612fb821093c4db0eb047ff1e94"
+    },
+    {
+      "path": "refs_packshot/master-product.png",
+      "sha256": "5a9aa67c382f4a265818533f3ec5e0b55fd5f153195b704bb267656cb63f0b86"
+    },
+    {
+      "path": "refs_packshot/front-three-quarter.png",
+      "sha256": "fddec29db13ad8a7768c7bdac946b58eebc8eda44d3ad17c8db2ecb205ad86fb"
+    },
+    {
+      "path": "refs_packshot/left-view.png",
+      "sha256": "6670f7debf76a38db78c786561ecad183e962569ca86ee9b490b1d3c59a589c4"
+    },
+    {
+      "path": "refs_packshot/rear-three-quarter.png",
+      "sha256": "66d8d507efcd8d00741f23d0d3fdd9887999a2a22b2f4bda9302bdf53cc22001"
+    },
+    {
+      "path": "refs_packshot/rear-view.png",
+      "sha256": "a4cb4e5596f34c5322907b8f2825a9ae5915e6f331e9c7e95608744559a38d2e"
+    },
+    {
+      "path": "refs_packshot/right-view.png",
+      "sha256": "932620ccf94d691e450f7cd31f44c7e6c994c12d67a8c2f450c2ecab5a831196"
+    },
+    {
+      "path": "refs_packshot/top-view.png",
+      "sha256": "d7b8257bdc679ded94bf081901d661a0f260db7f596c5ca900b517be9e3c833a"
+    }
+  ],
+  "prompt_path": "packshots_v3/front-view/prompt.md",
+  "requested_at": "2026-07-27T01:50:58.735Z",
+  "status": "generated",
+  "output_path": "packshots_v3/front-view/front-view.png",
+  "openai_created": 1785117208,
+  "usage": {
+    "input_tokens": 8,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 8
+    },
+    "output_tokens": 7024,
+    "output_tokens_details": {
+      "image_tokens": 7024,
+      "text_tokens": 0
+    },
+    "total_tokens": 7032
+  },
+  "generated_at": "2026-07-27T01:53:27.052Z"
+}

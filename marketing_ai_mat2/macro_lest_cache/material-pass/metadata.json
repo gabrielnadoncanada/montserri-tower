@@ -1,0 +1,39 @@
+{
+  "shot_id": "material-pass",
+  "product_name": "Petit Eveil learning tower V0.3 — extreme close-up detail crop",
+  "product_fingerprint": "design-gele-2026-07-28-macro",
+  "variant": "natural-matte birch plywood with solid beech dowels",
+  "mode": "edit",
+  "base_image": null,
+  "mask_image": null,
+  "model": "gpt-image-2",
+  "size": "1024x1024",
+  "quality": "high",
+  "background": "auto",
+  "input_fidelity": null,
+  "reference_images": [
+    {
+      "path": "refs_mat/macro_lest_cache/macro_lest_cache.png",
+      "sha256": "17dbdd0ebb2b7c7f2c29902d9019476071af9c1bd0f5feeb5edb78e2ccb6cced"
+    }
+  ],
+  "prompt_path": "marketing_ai_mat2/macro_lest_cache/material-pass/prompt.md",
+  "requested_at": "2026-07-29T18:38:29.241Z",
+  "status": "generated",
+  "output_path": "marketing_ai_mat2/macro_lest_cache/material-pass/material-pass.png",
+  "openai_created": 1785350467,
+  "usage": {
+    "input_tokens": 2815,
+    "input_tokens_details": {
+      "image_tokens": 1496,
+      "text_tokens": 1319
+    },
+    "output_tokens": 7024,
+    "output_tokens_details": {
+      "image_tokens": 7024,
+      "text_tokens": 0
+    },
+    "total_tokens": 9839
+  },
+  "generated_at": "2026-07-29T18:41:05.924Z"
+}

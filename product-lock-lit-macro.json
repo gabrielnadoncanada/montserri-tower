@@ -1,0 +1,34 @@
+{
+  "product_name": "Petit Eveil convertible crib V0.4 — extreme close-up detail crop",
+  "product_id": "lit-enfant-barreaux-v0-4-macro",
+  "variant": "natural-matte birch plywood, slatted panels",
+  "fingerprint": "V0-4-2026-07-29-macro",
+  "description": "This is an EXTREME CLOSE-UP crop of one detail of a birch plywood crib. The first reference image defines the exact crop: only a small part of the product is visible, most of it is outside the frame. The task is a material-realism pass on that crop, nothing more. The frame stays exactly where it is — same crop, same scale, same framing, same elements, same positions. Only the shading changes, from flat CG to photorealistic birch plywood.",
+  "overall_mm": { "length": 1382, "width": 772, "height": 880 },
+  "part_count": 1,
+  "visible_parts": [
+    "only the elements visible in the first reference image, at the same position, scale and crop"
+  ],
+  "materials": [
+    "18 mm birch plywood. Warm natural birch tone, honey-cream, NOT white, NOT painted, NOT bleached, NOT grey. Fine natural grain clearly visible, subtle veneer figure.",
+    "Every exposed edge, including the inside of every machined slot, shows the stacked laminations as thin alternating light and darker lines — this layered edge is a signature detail and must read clearly at this magnification.",
+    "clear water-based matte sealer, 5 to 15 gloss units, wood grain fully visible"
+  ],
+  "hardware": [
+    "black hex socket button-head M6 bolts and small recessed holes only where the reference shows them, at the same positions and the same size"
+  ],
+  "prohibited_changes": [
+    "NEVER zoom out, NEVER show the whole crib, NEVER recompose — the crop of the first reference image is the composition, exactly",
+    "never add any element that is not already visible in the reference crop",
+    "never remove or move an element that the reference shows",
+    "never turn a machined slot into a round spindle or a gap between separate bars",
+    "never enlarge the small bolt holes or turn them into decoration",
+    "never add engravings, grooves or texture strips on flat wood faces"
+  ],
+  "openings": [
+    "whatever the reference crop shows, unchanged"
+  ],
+  "mechanisms": [
+    "not applicable — this is a static material pass on a detail crop"
+  ]
+}

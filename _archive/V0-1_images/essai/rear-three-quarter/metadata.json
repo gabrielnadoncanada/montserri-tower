@@ -1,0 +1,67 @@
+{
+  "shot_id": "rear-three-quarter",
+  "product_name": "Petit Eveil learning tower — 3 platforms, 2 adjustable steps",
+  "product_fingerprint": "plan-V0.1-config-A",
+  "variant": "natural-matte birch plywood",
+  "mode": "edit",
+  "base_image": null,
+  "mask_image": null,
+  "model": "gpt-image-2",
+  "size": "1024x1024",
+  "quality": "high",
+  "background": "auto",
+  "input_fidelity": null,
+  "reference_images": [
+    {
+      "path": "refs_packshot/rear-three-quarter.png",
+      "sha256": "b45e460a84bbb9070ddc6fd1eccef598abc508bb7afd32b1bec19b538c9d4e46"
+    },
+    {
+      "path": "refs_packshot/master-product.png",
+      "sha256": "cd93799c1c6bfec52588e3af6483b252d7f8c0ff2aed7aea50b8f4fb47a9c16b"
+    },
+    {
+      "path": "refs_packshot/front-three-quarter.png",
+      "sha256": "38df33cdf2d7d0c890426060ca6cdd65e8f5d165e5d92152adc22c46e4f3b2c2"
+    },
+    {
+      "path": "refs_packshot/front-view.png",
+      "sha256": "e2c59da478a3bb01fb867a3b24857d13b48d616d17dd494a8c634b3995b55ca0"
+    },
+    {
+      "path": "refs_packshot/left-view.png",
+      "sha256": "c7a8534fcecc0d4df331961dadd4195e6a54efb36e01bb06f783278a88eec42f"
+    },
+    {
+      "path": "refs_packshot/rear-view.png",
+      "sha256": "d3a1ac77ea0c4f19e6fca8dcaa070264d51c5976c52360ae779b8a4097230eec"
+    },
+    {
+      "path": "refs_packshot/right-view.png",
+      "sha256": "5c686bdba36aae52813eb2c7150270a23106daeb420a2b84fdd8ba490e31aa1a"
+    },
+    {
+      "path": "refs_packshot/top-view.png",
+      "sha256": "b7c2ab3abb2eeca4ee2d15c27aaaed8ad501466adb5a2c04a6a346a5cc5663e3"
+    }
+  ],
+  "prompt_path": "essai/rear-three-quarter/prompt.md",
+  "requested_at": "2026-07-27T02:12:05.975Z",
+  "status": "generated",
+  "output_path": "essai/rear-three-quarter/rear-three-quarter.png",
+  "openai_created": 1785118469,
+  "usage": {
+    "input_tokens": 8,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 8
+    },
+    "output_tokens": 7024,
+    "output_tokens_details": {
+      "image_tokens": 7024,
+      "text_tokens": 0
+    },
+    "total_tokens": 7032
+  },
+  "generated_at": "2026-07-27T02:14:28.300Z"
+}
