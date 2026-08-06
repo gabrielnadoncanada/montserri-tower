@@ -1,0 +1,14 @@
+# secrets — le .env porte la cle OpenAI, il ne doit jamais partir sur GitHub
+.env
+
+# caches Python
+__pycache__/
+*.pyc
+
+# sauvegardes automatiques de Blender
+*.blend1
+
+# rendus : 117 Mo et entierement regenerables depuis les scripts d'etude
+# (etudes/rendu_*.py, rendu_photo_*.py). Ce qui fait foi est le .blend et le
+# script qui l'a produit, pas l'image.
+etude_rendu/
